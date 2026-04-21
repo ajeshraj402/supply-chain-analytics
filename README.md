@@ -6,7 +6,7 @@
 
 ## Database Schema
 
-![ER Diagram](ER%20Diagram.png)
+![ER Diagram](er_diagram.png)
 
 ---
 
